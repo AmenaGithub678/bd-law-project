@@ -3,7 +3,7 @@ import {  NavLink } from 'react-router';
 import logoImg from '../assets/logo.png'
 const Nav = () => {
     return (
-        <div>
+        <div className='w-11/12 mx-auto'>
         <div className="navbar bg-base-100 shadow-sm mt-8">
 <div className="navbar-start">
 <div className="dropdown">

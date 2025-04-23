@@ -6,7 +6,8 @@
     "consultationFee": 1500,
     "image": "https://i.ibb.co.com/DH3MZnth/lawyer1.png",
     "experience": 5,
-    "expertise": "Family Law"
+    "expertise": "Family Law",
+    "availableDays": ["Sunday", "Tuesday", "Thursday"]
   },
   {
     "id": 2,
@@ -15,7 +16,8 @@
     "consultationFee": 1200,
     "image": "https://i.ibb.co.com/XvNwqMp/team-1.jpg",
     "experience": 3,
-    "expertise": "Criminal Defense"
+    "expertise": "Criminal Defense",
+    "availableDays": ["Monday", "Wednesday", "Saturday"]
   },
   {
     "id": 3,
@@ -24,7 +26,8 @@
     "consultationFee": 1800,
     "image": "https://i.ibb.co.com/605fRG05/Nihad-Kabir-1.png",
     "experience": 6,
-    "expertise": "Corporate Law"
+    "expertise": "Corporate Law",
+    "availableDays": ["Sunday", "Wednesday"]
   },
   {
     "id": 4,
@@ -33,7 +36,8 @@
     "consultationFee": 2000,
     "image": "https://i.ibb.co.com/F4dh8xK9/Lawyer.png",
     "experience": 8,
-    "expertise": "Property Law"
+    "expertise": "Property Law",
+    "availableDays": ["Tuesday", "Thursday", "Saturday"]
   },
   {
     "id": 5,
@@ -42,7 +46,8 @@
     "consultationFee": 1300,
     "image": "https://i.ibb.co.com/8gGzcNh8/images.jpg",
     "experience": 4,
-    "expertise": "Immigration Law"
+    "expertise": "Immigration Law",
+    "availableDays": ["Monday", "Wednesday", "Friday"]
   },
   {
     "id": 6,
@@ -51,7 +56,8 @@
     "consultationFee": 1700,
     "image": "https://i.ibb.co.com/LhJ3QqqY/lawyer2.png",
     "experience": 7,
-    "expertise": "Tax Law"
+    "expertise": "Tax Law",
+    "availableDays": ["Sunday", "Thursday"]
   },
   {
     "id": 7,
@@ -60,15 +66,58 @@
     "consultationFee": 1400,
     "image": "https://i.ibb.co.com/F4dh8xK9/Lawyer.png",
     "experience": 2,
-    "expertise": "Environmental Law"
+    "expertise": "Environmental Law",
+    "availableDays": ["Tuesday", "Friday"]
   },
   {
     "id": 8,
     "name": "Farhan Siddiqui",
     "licenseNumber": "BDL-2022-033",
     "consultationFee": 1600,
-    "image": "https://i.ibb.co.com/F4dh8xK9/Lawyer.png",
+    "image": "https://i.ibb.co.com/DH3MZnth/lawyer1.png",
     "experience": 5,
-    "expertise": "Labor Law"
+    "expertise": "Labor Law",
+    "availableDays": ["Monday", "Wednesday", "Saturday"]
+  },
+  {
+    "id": 9,
+    "name": "Maliha Sultana",
+    "licenseNumber": "BDL-2025-039",
+    "consultationFee": 1550,
+    "image": "https://i.ibb.co.com/8gGzcNh8/images.jpg",
+    "experience": 4,
+    "expertise": "Human Rights Law",
+    "availableDays": ["Sunday", "Tuesday"]
+  },
+  {
+    "id": 10,
+    "name": "Imran Kabir",
+    "licenseNumber": "BDL-2023-045",
+    "consultationFee": 1250,
+    "image": "https://i.ibb.co.com/8gGzcNh8/images.jpg",
+    "experience": 3,
+    "expertise": "Banking Law",
+    "availableDays": ["Monday", "Friday"]
+  },
+  {
+    "id": 11,
+    "name": "Lubna Ferdous",
+    "licenseNumber": "BDL-2022-059",
+    "consultationFee": 1900,
+    "image": "https://i.ibb.co.com/605fRG05/Nihad-Kabir-1.png",
+    "experience": 6,
+    "expertise": "Cyber Law",
+    "availableDays": ["Wednesday", "Saturday"]
+  },
+  {
+    "id": 12,
+    "name": "Asif Mahmud",
+    "licenseNumber": "BDL-2020-022",
+    "consultationFee": 1450,
+    "image": "https://i.ibb.co.com/LhJ3QqqY/lawyer2.png",
+    "experience": 9,
+    "expertise": "Constitutional Law",
+    "availableDays": ["Tuesday", "Thursday", "Saturday"]
   }
 ]
+

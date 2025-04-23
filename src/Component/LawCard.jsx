@@ -1,10 +1,11 @@
 import React from 'react';
 import { PiMatrixLogoThin } from "react-icons/pi";
 import './LawCard.css'
+import { Link } from 'react-router';
 
 const LawCard = ({lawyer}) => {
     // console.log(lawyer)
-    const { name, licenseNumber, image, experience,expertise } = lawyer || {};
+    const { name, licenseNumber, image, experience,expertise, id } = lawyer || {};
 
     return (
       <div> 
@@ -22,7 +23,9 @@ const LawCard = ({lawyer}) => {
     <p className='text-[#0F0F0F99] font-medium text-lg'>{expertise}</p>
     <p className='flex text-[#0F0F0FB3] text-base font-medium '><span ><PiMatrixLogoThin className='font-extrabold' size={30}/></span>License No: {licenseNumber}</p>
     <div className="card-actions ">
+      <Link to={`/lawyer-details/${id}`}>
       <button className="btn w-full rounded-2xl text-[#176AE5] font-bold text-base border-[#176AE533] bg-white hover:bg-[#AEEA94]">View Details</button>
+      </Link>
     </div>
   </div>
 </div>

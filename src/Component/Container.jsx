@@ -6,7 +6,6 @@ const Container = ({lawyers}) => {
     // console.log(lawyers)
 
     const [displayLaweyers,setDisplayLaweyers] = useState([])
-
     const [showAll,setShowAll]=useState(false)
 
  useEffect(()=>{
@@ -19,7 +18,7 @@ const Container = ({lawyers}) => {
     },[showAll,lawyers])
 
     return (
-        <div className='mt-25'>
+        <div className='pt-25 w-11/12 mx-auto'>
         <div className=' text-center items-center '>
         <h1 className='text-[#0F0F0F] text-4xl font-medium'>Our Best Lawyers</h1>
         <p className='font-normal text-base text-[#0F0F0FCC] mt-4'>Our platform connects you with verified, experienced Lawyers across various specialties — all at your convenience. Whether it's a routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
