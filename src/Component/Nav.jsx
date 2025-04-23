@@ -1,5 +1,6 @@
 import React from 'react';
-
+import {  NavLink } from 'react-router';
+import logoImg from '../assets/logo.png'
 const Nav = () => {
     return (
         <div>
@@ -12,25 +13,31 @@ const Nav = () => {
   <ul
     tabIndex={0}
     className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><a>Home</a></li>
-  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><a>My-Bookings</a></li>
-  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><a>Blogs</a></li>
-  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]' ><a>Contact Us</a></li>
+
+  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><NavLink className={({ isActive})=>  isActive ? 'text-blue-500 font-bold':''}  to='/'
+  >Home</NavLink></li>
+  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><NavLink className={({ isActive})=>  isActive ? 'text-blue-500 font-bold':''} to='/about'>My-Bookings</NavLink></li>
+  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><NavLink className={({ isActive})=>  isActive ? 'text-blue-500 font-bold':''} to='/blogs' >Blogs</NavLink></li>
+  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]' ><NavLink className={({ isActive})=>  isActive ? 'text-blue-500 font-bold':''} to='/contact'>Contact Us</NavLink></li>
   </ul>
 </div>
-<a className="text-xl text-[#0F0F0FCC] font-bold">Law.BD</a>
+
+<a className="text-xl text-[#0F0F0FCC] font-bold flex"> <img src={logoImg}/>
+  Law.BD</a>
 </div>
 <div className="navbar-center hidden lg:flex">
 <ul className="menu menu-horizontal px-1">
-  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><a>Home</a></li>
-  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><a>My-Bookings</a></li>
-  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><a>Blogs</a></li>
-  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]' ><a>Contact Us</a></li>
+  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><NavLink className={({ isActive})=>  isActive ? 'text-blue-500 font-bold':''}  to='/'
+  >Home</NavLink></li>
+  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><NavLink className={({ isActive})=>  isActive ? 'text-blue-500 font-bold':''} to='/about'>My-Bookings</NavLink></li>
+  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]'><NavLink className={({ isActive})=>  isActive ? 'text-blue-500 font-bold':''} to='/blogs' >Blogs</NavLink></li>
+  <li className='font-muslish font-semibold text-lg text-[#0F0F0FB3]' >
+    <NavLink className={({ isActive})=>  isActive ? 'text-blue-500 font-bold':''} to='/contact'>Contact Us</NavLink></li>
 </ul>
 </div>
 <div className="navbar-end">
-<a className="btn font-muslish bg-[#0EA106] rounded-2xl text-[#FFFFFF]
-text-lg">Contact Now</a>
+<NavLink  className="btn font-muslish bg-[#0EA106] rounded-2xl text-[#FFFFFF]
+text-lg">Contact Now</NavLink>
 </div>
 </div>
     </div>

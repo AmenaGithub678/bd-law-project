@@ -6,9 +6,14 @@ import { Outlet } from 'react-router';
 const MainLayouts = () => {
     return (
         <>
+       
         <Nav/>
+        <div className=' min-h-[calc(100vh-302px)]'>
         <Outlet/>
+        </div>
         <Footer/>
+        
+     
         </>
     );
 };

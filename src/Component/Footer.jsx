@@ -1,13 +1,15 @@
 import React from 'react';
 import { FaFacebook,FaInstagram,FaLinkedin } from "react-icons/fa";
-// import { FaFacebook,FaInstagram,FaLinkedin } from "react-icons/fa";
+import logoImg from '../assets/logo.png'
 const Footer = () => {
     return (
        <div>
           <footer className=" bg-[#0F0F0F] footer footer-horizontal footer-center text-base-content rounded p-10 ">
           
-          <div className=''>
-          <h2 className="text-xl text-[#FFFF] font-bold">Law.BD</h2>
+          <div className='flex'>
+          <img src={logoImg} alt="" />
+          <h2 className="text-xl text-[#FFFF] font-bold">
+            Law.BD</h2>
           </div>
         
           <nav className="grid grid-flow-col gap-4">
@@ -32,7 +34,6 @@ const Footer = () => {
               <a>
               <FaLinkedin className='text-blue-700' 
              size={30}/>
-
               </a>
             </div>
           </nav>

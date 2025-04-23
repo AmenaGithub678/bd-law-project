@@ -1,13 +1,14 @@
 import React from 'react';
 import Banner from '../Component/Banner';
-import CountUp from '../Component/CountUp';
+import Counter from '../Component/Counter';
+
 
 const Home = () => {
     return (
         <div>
             <Banner/>
             <p>Phones Container</p>
-            <CountUp/>
+          <Counter/>
         </div>
     );
 };

@@ -1,12 +1,13 @@
 import React from 'react';
+import CountUp from 'react-countup';
+
 import doctorImg from '../assets/success-doctor.png'
 import patientImg from '../assets/success-patients.png'
 import reviewImg from '../assets/success-review.png'
 import staffImg from '../assets/success-staffs.png'
- 
-const CountUp = () => {
-    return (
-      <div className='my-25'>
+const Counter = () => {
+  return (
+    <div className='my-25'>
       
       <div className=' content-center items-center text-center'>
           <h1 className='font-bold text-4xl text-[#0F0F0F]'>
@@ -22,7 +23,7 @@ const CountUp = () => {
         <div className="card-body ">
          
           <img src={doctorImg} className='w-[50px]'/>
-          <h2 className="card-title text-5xl text-[#0F0F0F] font-bold">199+</h2>
+          <h2 className="card-title text-5xl text-[#0F0F0F] font-bold">  <CountUp end={199} />+</h2>
           <p className='text-xl font-medium text-[#0F0F0F99]'>Total Lawyer</p>
          
         </div>
@@ -32,7 +33,7 @@ const CountUp = () => {
         <div className="card-body">
          
           <img src={patientImg} className='w-[50px]'/>
-          <h2 className="card-title text-5xl text-[#0F0F0F] font-bold">467+</h2>
+          <h2 className="card-title text-5xl text-[#0F0F0F] font-bold"><CountUp end={467} />+</h2>
           <p className='text-xl font-medium text-[#0F0F0F99]'>Total Reviews</p>
          
         </div>
@@ -42,7 +43,7 @@ const CountUp = () => {
         <div className="card-body">
        
           <img src={reviewImg} className='w-[50px]'/>
-          <h2 className="card-title text-5xl text-[#0F0F0F]font-bold">1900+</h2>
+          <h2 className="card-title text-5xl text-[#0F0F0F]font-bold"> <CountUp end={1900} />+</h2>
           <p className='text-xl font-medium text-[#0F0F0F99]'>Cases Initiated</p>
         
         </div>
@@ -52,18 +53,23 @@ const CountUp = () => {
         <div className="card-body">
          
           <img src={staffImg} className='w-[50px]'/>
-          <h2 className="card-title text-5xl text-[#0F0F0F]font-bold">300+</h2>
+          <h2 className="card-title text-5xl text-[#0F0F0F]font-bold"> <CountUp end={300} />+</h2>
           <p className='text-xl font-medium text-[#0F0F0F99]'>Total Stuffs</p>
          
         </div>
       </div>
-      
-      
       </div>
-      
-       
       </div>
-    );
+  );
 };
 
-export default CountUp;
+export default Counter;
+
+
+
+
+
+
+ 
+
+
