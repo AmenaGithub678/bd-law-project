@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Ayesha Rahman",
+    "licenseNumber": "BDL-2025-001",
+    "consultationFee": 1500,
+    "image": "https://i.ibb.co.com/DH3MZnth/lawyer1.png",
+    "experience": 5,
+    "expertise": "Family Law"
+  },
+  {
+    "id": 2,
+    "name": "Tanvir Hasan",
+    "licenseNumber": "BDL-2023-014",
+    "consultationFee": 1200,
+    "image": "https://i.ibb.co.com/XvNwqMp/team-1.jpg",
+    "experience": 3,
+    "expertise": "Criminal Defense"
+  },
+  {
+    "id": 3,
+    "name": "Sadia Noor",
+    "licenseNumber": "BDL-2024-018",
+    "consultationFee": 1800,
+    "image": "https://i.ibb.co.com/605fRG05/Nihad-Kabir-1.png",
+    "experience": 6,
+    "expertise": "Corporate Law"
+  },
+  {
+    "id": 4,
+    "name": "Raihan Chowdhury",
+    "licenseNumber": "BDL-2022-007",
+    "consultationFee": 2000,
+    "image": "https://i.ibb.co.com/F4dh8xK9/Lawyer.png",
+    "experience": 8,
+    "expertise": "Property Law"
+  },
+  {
+    "id": 5,
+    "name": "Meherun Jahan",
+    "licenseNumber": "BDL-2023-010",
+    "consultationFee": 1300,
+    "image": "https://i.ibb.co.com/8gGzcNh8/images.jpg",
+    "experience": 4,
+    "expertise": "Immigration Law"
+  },
+  {
+    "id": 6,
+    "name": "Zubair Ahmed",
+    "licenseNumber": "BDL-2021-015",
+    "consultationFee": 1700,
+    "image": "https://i.ibb.co.com/LhJ3QqqY/lawyer2.png",
+    "experience": 7,
+    "expertise": "Tax Law"
+  },
+  {
+    "id": 7,
+    "name": "Nafisa Karim",
+    "licenseNumber": "BDL-2024-027",
+    "consultationFee": 1400,
+    "image": "https://i.ibb.co.com/F4dh8xK9/Lawyer.png",
+    "experience": 2,
+    "expertise": "Environmental Law"
+  },
+  {
+    "id": 8,
+    "name": "Farhan Siddiqui",
+    "licenseNumber": "BDL-2022-033",
+    "consultationFee": 1600,
+    "image": "https://i.ibb.co.com/F4dh8xK9/Lawyer.png",
+    "experience": 5,
+    "expertise": "Labor Law"
+  }
+]
