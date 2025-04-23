@@ -4,8 +4,10 @@ import './LawCard.css'
 
 const LawCard = ({lawyer}) => {
     // console.log(lawyer)
-    const { name, licenseNumber, consultationFee, image, experience,expertise } = lawyer || {};
+    const { name, licenseNumber, image, experience,expertise } = lawyer || {};
+
     return (
+      <div> 
 <div className="card card-side bg-base-100 shadow-sm px-12">
   <figure>
     <img className='w-[120px] rounded-3xl py-4 px-2 '
@@ -24,6 +26,10 @@ const LawCard = ({lawyer}) => {
     </div>
   </div>
 </div>
+
+</div> 
+
+
     );
 };
 
