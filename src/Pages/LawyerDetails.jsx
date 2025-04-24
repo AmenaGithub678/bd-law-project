@@ -1,14 +1,21 @@
 import React from 'react';
 import { useLoaderData, useParams, useNavigate } from 'react-router';
-import { addAppointment } from '../utils'; // Assuming you have this function
+import { addAppointment } from '../utils'; 
+import NoLawyer from './NoLawyer';
 
 const LawyerDetails = () => {
   const data = useLoaderData();
   const { id } = useParams();
   const navigate = useNavigate();
 
+
+  
   // Find the single lawyer based on ID
   const singleLawyer = data.find((lawyer) => lawyer.id === parseInt(id));
+
+  if (!singleLawyer) {
+    return <NoLawyer />;
+  }
   const { name, licenseNumber, image, experience, expertise, consultationFee, availableDays } = singleLawyer || {};
 
   // Handle Appointment Booking

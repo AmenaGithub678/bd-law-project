@@ -1,4 +1,4 @@
-// Save a new lawyer to localStorage
+
 export const addAppointment = (lawyer) => {
     const appointments = JSON.parse(localStorage.getItem('appointments')) || [];
 
@@ -9,10 +9,17 @@ export const addAppointment = (lawyer) => {
     localStorage.setItem('appointments', JSON.stringify(appointments));
   };
   
-  // Retrieve all appointments from localStorage
+  // get data appointments from localStorage
   export const getAppointment = () => {
     const appointments = localStorage.getItem('appointments');
     if (appointments) return JSON.parse(appointments);
     return [];
   };
+
+
+  export const removeLawyer = id =>{
+    const appointments = getAppointment()
+    const remainingAppointments =appointments.filter(lawyer => lawyer.id !== id)
+    localStorage.setItem('appointments', JSON.stringify(remainingAppointments));
+  }
   
