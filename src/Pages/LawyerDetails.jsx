@@ -14,7 +14,7 @@ const LawyerDetails = () => {
   const singleLawyer = data.find((lawyer) => lawyer.id === parseInt(id));
 
   if (!singleLawyer) {
-    return <NoLawyer />;
+    return <NoLawyer lawyerInvalidId={id} />;
   }
   const { name, licenseNumber, image, experience, expertise, consultationFee, availableDays } = singleLawyer || {};
 
@@ -66,6 +66,7 @@ const LawyerDetails = () => {
         <div className="card w-11/12 mx-auto bg-base-100 card-xl shadow-sm">
           <div className="card-body text-center">
             <h2 className="text-[#0F0F0F] font-bold text-2xl">Book an Appointment</h2>
+            
             <button onClick={handleAppointment} className="btn btn-soft btn-secondary bg-[#0EA106] text-white md:w-[100%] rounded-3xl mt-2">
               Book Appointment
             </button>

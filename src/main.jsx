@@ -4,6 +4,7 @@ import './index.css'
 
 import {RouterProvider } from 'react-router'
 import { router } from './routes/routes.jsx'
+import { Toaster } from 'react-hot-toast'
 
 
 createRoot(document.getElementById('root')).render(
