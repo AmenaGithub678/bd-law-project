@@ -26,12 +26,14 @@ const Footer = () => {
     size={30}/>
                 
               </a>
-              <a>
+
+              <a href='https://www.facebook.com/share/1C1soTKAwH/'>
               <FaInstagram className='text-blue-700' 
                 size={30}/>
                 
               </a>
-              <a>
+
+              <a href='https://www.linkedin.com/in/amena-akter-0736b52b5/'>
               <FaLinkedin className='text-blue-700' 
              size={30}/>
               </a>

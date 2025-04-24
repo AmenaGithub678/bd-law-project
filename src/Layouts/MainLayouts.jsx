@@ -5,13 +5,12 @@ import { Outlet, useNavigation } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 
 const MainLayouts = () => {
-  const navigation = useNavigation(); // 💡 this tracks route changes
-
+  const navigation = useNavigation(); 
   return (
     <>
       <Nav />
 
-      {/* Spinner appears when navigating */}
+  
       {navigation.state === 'loading' && (
         <div className="flex justify-center items-center py-4">
           <span className="loading loading-bars loading-lg"></span>
